@@ -5,6 +5,8 @@ permalink: /publications/
 author_profile: true
 ---
 
+1. Yu S, Chen J, Sakaue S, Sun W, Lila E, **Qi G**. Scalable cell-state-resolved TWAS identified dynamic autoimmune disease genes along functional programs. ***medRxiv*** (2026). <https://doi.org/10.64898/2026.11.20.26368605>.
+
 1. Kim H, Brody JA, **Qi G**, Ye T, Kalani R, Appel LJ, Rebholz CM, Davies NM, Floyd JS. Circulating proteins altered in response to the Dietary Approaches to Stop Hypertension (DASH) diet suggest underlying molecular mechanisms and long-term health benefits. ***medRxiv*** (2026). <https://doi.org/10.64898/2026.07.22.26358749>.
 
 1. Heavner BD, Wheeler MM, …, **Qi G**,…, Genomics Research to Elucidate the Genetics of Rare Diseases (GREGoR) Consortium, GREGoR Consortium Data Standards and Analysis Working Group, Berger SI, Chong J. Building an interoperable rare disease multi-omic resource: the GREGoR data model and dataset. ***bioRxiv*** (2026). <https://doi.org/10.64898/2026.05.15.725546>.
