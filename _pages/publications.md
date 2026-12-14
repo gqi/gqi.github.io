@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-1. **Qi G**, Rebholz CM, Kim H. UPFinder-beta, a large language model to automatically classify food processing levels and identify ultra-processed foods in NHANES according to the Nova framework: a cross-sectional validation study. ***medRxiv*** (2026). <https://www.medrxiv.org/content/10.64898/2026.12.07.26369905v1>.
+1. **Qi G**, Rebholz CM, Kim H. UPFinder-beta, a large language model to automatically classify food processing levels and identify ultra-processed foods in NHANES according to the Nova framework: a cross-sectional validation study. ***American Journal of Clinical Nutrition***. In press. (2026). <https://www.medrxiv.org/content/10.64898/2026.12.07.26369905v1>.
 
 
 1. Yu S, Chen J, Sakaue S, Sun W, Lila E, **Qi G**. Scalable cell-state-resolved TWAS identified dynamic autoimmune disease genes along functional programs. ***medRxiv*** (2026). <https://doi.org/10.64898/2026.11.20.26368605>.
