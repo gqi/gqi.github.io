@@ -5,6 +5,8 @@ permalink: /softwares/
 author_profile: true
 ---
 
+[UPFinder](https://huggingface.co/ghqi/UPFinder): Classifying foods based on processing levels using large language models.
+
 [TWiST](https://github.com/gqi/TWiST): Transcriptome-wide association studies at cell state level using single-cell eQTL data.
 
 [MRMix](https://github.com/gqi/MRMix): Mendelian randomization analysis using mixture models.
